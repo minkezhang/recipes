@@ -38,12 +38,14 @@ Makes ~40 cookies.
 
 #### Chocolate
 
-TODO(minkezhang): Explore Nutella or dark chocolate bourbon ganache.
+> [!NOTE]
+> TODO(minkezhang): Explore Nutella or dark chocolate bourbon ganache.
 
 #### Banana
 
-TODO(minkezhang): Explore roasted bananas and honey / cinnamon; explore banana
-cookie dough.
+> [!NOTE]
+> TODO(minkezhang): Explore roasted bananas and honey / cinnamon; explore banana
+> cookie dough.
 
 ## Directions
 
