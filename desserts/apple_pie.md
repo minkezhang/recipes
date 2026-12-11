@@ -4,7 +4,8 @@ Last Updated 12.11.2026
 
 This makes one 9in diameter pie.
 
-TODO(minkezhang): Add brie as a layer or chunks throughout filling. See [A Taste of Madness](https://www.atasteofmadness.com/brie-and-apple-pie/) (~125g brie, layered).
+> [!NOTE]
+> TODO(minkezhang): Add brie as a layer or chunks throughout filling. See [A Taste of Madness](https://www.atasteofmadness.com/brie-and-apple-pie/) (~125g brie, layered).
 
 ## Ingredients
 
