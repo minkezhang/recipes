@@ -4,7 +4,8 @@ Last Updated 09.17.2024
 
 Makes ~10 50g mooncakes.
 
-TODO(minkezhang): https://thewoksoflife.com/ham-nut-mooncake-recipe/
+> [!NOTE]
+> TODO(minkezhang): Try ham and nut filling. See [The Woks of Life](https://thewoksoflife.com/ham-nut-mooncake-recipe/).
 
 ## Ingredients
 
