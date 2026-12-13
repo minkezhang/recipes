@@ -8,7 +8,7 @@ Makes 16 servings.
 > Spread 2tbsp crystallized ginger or orange peel on top of Nutella or crumble.
 
 > [!Note]
-> Add an additional 3tbsp of matcha or freeze-dried strawberry powder to shortbread.
+> Add an additional 3tbsp of matcha or freeze-dried strawberry powder to shortbread. Also consider e.g. chai spices, sea salt flakes, orange zest, ground tea leaves, coffee grounds, rosewater, etc.
 
 ## Ingredients
 
