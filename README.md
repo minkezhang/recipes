@@ -91,8 +91,6 @@
    [The Woks of Life](https://thewoksoflife.com/tang-yuan-recipe/)
    [China Sichuan Food](https://www.chinasichuanfood.com/black-sesame-buns/)
    [The Plant-Based Wok](https://theplantbasedwok.com/black-sesame-steamed-buns/)
-1. Nutella Crumble[^1]
-   [Just So Tasty](https://www.justsotasty.com/nutella-crumb-bars/)
 1. Bingfen (冰粉)
    [Youtube](https://www.youtube.com/watch?v=dwMmz43HptI)
 1. Liege Waffles
@@ -138,9 +136,6 @@
    adding ~2tsp immediately before serving
 1. Explore https://www.tasteatlas.com/best-rated-appetizers-in-sichuan
 
-[^1]: Try with 3tbsp matchaor freeze-dried strawberry powder in the shortbread,
-    and candied orange peels and / or orange zest on top of the Nutella and
-    crumbs.
 [^2]: Try with bean sprouts instead.
 [^3]: Try with garnishes: grated sharp cheddar and ground sea salt finish; or
     lemon juice with salted caramel and ground sea salt and lemon zest finish
