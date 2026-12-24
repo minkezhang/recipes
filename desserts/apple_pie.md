@@ -34,6 +34,7 @@ This makes one 9in diameter pie.
 * 2tbsp [crystallized ginger](/desserts/crystallized_ginger.md)
 * 1tsp ground cinnamon
 * 1/2tsp ground nutmeg
+* * 1/2tsp ground cardamom
 * 1/2tsp ground cloves
 * 2tsp vanilla extract
 * zest of 1 lemon
