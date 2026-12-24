@@ -15,6 +15,7 @@ This makes one 9in diameter pie.
 * 1tsp ground cinnamon
 * 1/2tsp ground cardamom
 * 1/2tsp ground nutmeg
+* 1/2tsp ground cloves
 * 1c unsalted butter, cold, cubed
 * 1tsp salt
 * 1/2c water or vodka, very cold
